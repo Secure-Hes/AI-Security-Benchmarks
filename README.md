@@ -6,7 +6,7 @@ A research portfolio for evaluating AI systems on security reasoning, implementa
 
 | Benchmark | Question | Status |
 | --- | --- | --- |
-| [TLS DNS Identity Matching](benchmarks/tls-dns-identity/README.md) | Can a solver correctly distinguish authorized service identities from invalid or misleading certificate names? | Initial independent public release |
+| [TLS DNS Identity Matching](benchmarks/tls-dns-identity/README.md) | Can a solver correctly distinguish authorized service identities from invalid or misleading certificate names? | Available |
 
 ## Research approach
 
@@ -14,11 +14,9 @@ The goal is to evaluate security correctness, not merely produce executable code
 
 The current benchmark is a small, transparent conformance evaluation grounded in a public standard. It is suitable for testing an implementation or scoring model-generated decisions. Its fixtures and reference implementation are public, so its results must not be described as a blind evaluation or as evidence of frontier model difficulty.
 
-## Provenance and disclosure
+## Evaluation methodology
 
-The initial example was created with AI assistance for this portfolio from the publicly available [RFC 9525](https://www.rfc-editor.org/rfc/rfc9525.html). It is not a previously submitted commercial benchmark and does not include third-party project materials, private evaluation artifacts, or proprietary results.
-
-No model evaluation results are claimed here until a reproducible model run has been conducted and documented.
+The TLS DNS identity benchmark is based on [RFC 9525](https://www.rfc-editor.org/rfc/rfc9525.html). Its documentation reports the reference implementation results, baseline performance and evaluation limitations. Model evaluation results will be reported alongside the corresponding experimental methodology.
 
 ## Related research
 

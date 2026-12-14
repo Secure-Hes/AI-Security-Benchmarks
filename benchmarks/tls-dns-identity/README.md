@@ -61,4 +61,3 @@ Initial validation in the JavaScript evaluation runtime:
 
 The baseline is a simplified illustrative matching algorithm, not a tested production TLS library or an AI model. The command-line wrapper has not been independently executed in Node.js in this initial validation. All fixtures and answers are public; category names also indicate fixture families. This is a reproducible development and conformance evaluation, not a sealed model benchmark. Results from this small patterned dataset cannot establish general model capability or real-world TLS security.
 
-This initial benchmark was generated with AI assistance from the public RFC for this research portfolio, independently of submitted commercial benchmark artifacts. No external project scores are used.
