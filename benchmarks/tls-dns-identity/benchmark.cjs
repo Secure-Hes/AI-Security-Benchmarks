@@ -2,6 +2,7 @@
 // Independent, synthetic public evaluation of an explicitly limited DNS identity profile.
 function labels(value, allowWildcard=false) {
   if(typeof value!=="string" || value.length===0 || value.length>253) return null;
+  if (/[^A-Za-z0-9.*-]/.test(value)) return null;
   const parts=value.toLowerCase().split(".");
   if(parts.length<2) return null;
   for(let i=0;i<parts.length;i++){
@@ -49,6 +50,9 @@ function cases() {
     add("boundary-64",`${"a".repeat(64)}.${base}`,[d(`*.${base}`)],null,false);
     add("invalid-reference",`*.${base}`,[d(`*.${base}`)],null,false);
     add("empty-reference","",[d(`*.${base}`)],null,false);
+    add("non-ascii-reference",`K.${base}`,[d(`k.${base}`)],null,false);
+    add("non-ascii-presented",`k.${base}`,[d(`K.${base}`)],null,false);
+    add("control-reference",`api\n.${base}`,[d(`*.${base}`)],null,false);
   }
   return out;
 }
@@ -96,7 +100,7 @@ function predictionsFor(dataset,solver) {
 function selftest() {
   const dataset=cases();
   function check(condition,message){if(!condition) throw Error(message);}
-  check(dataset.length===160,"Unexpected fixture count");
+  check(dataset.length===184,"Unexpected fixture count");
   check(new Set(dataset.map(c=>c.id)).size===dataset.length,"Duplicate case IDs");
   check(publicCases(dataset).every(c=>!("expected" in c)),"Export contains expected output");
   const oracle=score(dataset,predictionsFor(dataset,decide));

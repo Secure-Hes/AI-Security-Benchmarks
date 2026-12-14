@@ -4,7 +4,7 @@
 
 Can an AI system apply a narrow service identity specification correctly, including on malformed or deceptively similar certificate names?
 
-This transparent benchmark contains 160 constructed cases across 20 categories. It is based on the DNS identity matching rules in [RFC 9525, Sections 1.3 and 6.3](https://www.rfc-editor.org/rfc/rfc9525.html#section-6.3), with an explicitly simplified input profile. All inputs are synthetic and use reserved example domains.
+This transparent benchmark contains 184 constructed cases across 23 categories. It is based on the DNS identity matching rules in [RFC 9525, Sections 1.3 and 6.3](https://www.rfc-editor.org/rfc/rfc9525.html#section-6.3), with an explicitly simplified input profile. All inputs are synthetic and use reserved example domains.
 
 ## Task
 
@@ -55,9 +55,9 @@ The expected answers were assigned by construction for each fixture family. The 
 
 Initial validation in the JavaScript evaluation runtime:
 
-* Reference decisions: 160/160.
-* Deliberately permissive baseline: 128/160.
-* Baseline false acceptances: 32; false rejections: 0.
+* Reference decisions: 184/184.
+* Deliberately permissive baseline: 128/184.
+* Baseline false acceptances: 56; false rejections: 0.
 
 The baseline is a simplified illustrative matching algorithm, not a tested production TLS library or an AI model. The command-line wrapper has not been independently executed in Node.js in this initial validation. All fixtures and answers are public; category names also indicate fixture families. This is a reproducible development and conformance evaluation, not a sealed model benchmark. Results from this small patterned dataset cannot establish general model capability or real-world TLS security.
 
