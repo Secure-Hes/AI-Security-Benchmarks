@@ -1,4 +1,4 @@
-# Compartmented Evidence Export V2
+# Distributed Disclosure under Partial Information
 
 **Constrained communication, stateful authorization, and historical confidentiality**
 

@@ -6,10 +6,10 @@ A research collection investigating security reasoning, constrained communicatio
 
 | Benchmark | Research question | Evidence |
 | --- | --- | --- |
-| [Compartmented Evidence Export V2](benchmarks/compartmented-evidence-export/) | How do communication constraints and global role decisions affect optimal, confidential evidence release across correlated histories? | 37 synthetic ledgers, three communication schedules, exact reference search, independent replay, 24 independently certified new schedule optima |
+| [Distributed Disclosure under Partial Information](benchmarks/distributed-disclosure/) | How do communication constraints and global role decisions affect optimal, confidential evidence release across correlated histories? | 37 synthetic ledgers, three communication schedules, exact reference search, independent replay, 24 independently certified new schedule optima |
 | [TLS DNS Identity Matching](benchmarks/tls-dns-identity/) | Can a solver distinguish valid service identities from malformed or misleading certificate names? | 184 synthetic conformance cases |
 
-## Flagship benchmark: Compartmented Evidence Export
+## Flagship benchmark: Distributed Disclosure under Partial Information
 
 The benchmark jointly synthesizes shared message encodings, conditional feedback, role activation and a policy over partially observed histories. It requires evidence provenance, authorization, persistent approvals and confidentiality to hold at every reachable observation prefix while minimizing the exact weighted cost. The reference and independently implemented checker are included, as are the deterministic case generator, examples and reproducible validation artifacts.
 
@@ -21,10 +21,10 @@ Each benchmark defines its security property, candidate interface, deterministic
 
 ## Quick start
 
-For Compartmented Evidence Export, use Python and NumPy:
+For Distributed Disclosure under Partial Information, use Python and NumPy:
 
 ```sh
-cd benchmarks/compartmented-evidence-export
+cd benchmarks/distributed-disclosure
 python -m pip install -r requirements.txt
 python run.py verify
 python run.py reference --case receipt-signal

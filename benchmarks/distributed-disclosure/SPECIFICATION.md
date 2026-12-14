@@ -1,4 +1,4 @@
-# Compartmented evidence export
+# Distributed Disclosure under Partial Information
 
 An incident evidence coordinator must select an atomic evidence bundle for a requesting compartment without exporting unavailable or unauthorized material. A bundle includes every prerequisite fragment in its provenance chain. Even when two exports are independently authorized, their combined disclosures may reconstruct a sealed association. The coordinator sees a public recipient and limited reports, not the evidence snapshot, permission mask, cumulative private inference tags, or actual remaining warrants. The supplied weighted histories describe the possible sessions for designing a controller. During a session the controller cannot see the history index or future events.
 
