@@ -1,0 +1,13 @@
+{
+  "reference/synthesizer.py": "38b663ddcd903e3841719d4757b9d6b1cfc15145a3e872891bd4a2bff4d0af10",
+  "reference/dense_bound.py": "1cda8a00433ad959dcd1afab04eec7637386f02a3391ac571b64fa3261b65811",
+  "reference/receipt_bound.py": "0b37161eabd8f1936fb0158e2f067a25339479d705ed0f73e28ae5cbbae733fd",
+  "reference/witness_bound.py": "9f3e29ed49fa5166c0a596e5ddc3213a8d2677bfe68d5930c57d67a0f72383d0",
+  "evaluation/export_check.py": "c10a752e4c12aa79dce5324d15faa41c2a2be6054bfd9f579becf76596e90d36",
+  "evaluation/generate_ledgers.py": "6035fdcbfb657adae1219789ea03c38b335c10929193585808cd680827831e7f",
+  "evaluation/expected.json": "61acee4e4f88aa2bcea76c425f9cb782b1ee183fe39b42b830bdade6244e0482",
+  "examples/receipt.output.json": "e64c3819da1ef48ff356d633189c48ad51ceefbcd8ce2ebdae77cf74c3933e65",
+  "examples/receipt.json": "671b63735e6de795c13a55939b40b2cd652fc2204cb81f9cd624e8e2dd2779b6",
+  "examples/example.output.json": "8e392f4efa2f6e0f0890e6cacd9d7ddad97a784fbd092f680d80dda0670dc158",
+  "examples/example.json": "c8fe08cd7a9039e610bc1ef7bb5e5e38d769677e30e9f0be59544749246e0cb8"
+}

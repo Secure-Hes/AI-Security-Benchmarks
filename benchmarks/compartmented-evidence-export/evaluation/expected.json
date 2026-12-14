@@ -1,0 +1,335 @@
+[
+  {
+    "id": "dense-0",
+    "input_sha256": "402db7c24ab5d48ac5d23a2ab2ed374ac434e376d63cfa7386cde8cf5238eedd",
+    "scores": {
+      "adaptive": 2469415,
+      "early": 2471107,
+      "lab_independent": 2486714
+    }
+  },
+  {
+    "id": "dense-1",
+    "input_sha256": "06405d7505903ed30db304b8a33ed10001d57e7f8405ab0755bfb58fce74d350",
+    "scores": {
+      "adaptive": 2385387,
+      "early": 2386386,
+      "lab_independent": 2395449
+    }
+  },
+  {
+    "id": "ordinary-00",
+    "input_sha256": "5a61997c03e66561252f2803063e59711ef64cfb7ae689a9acaead1c53ca6e70",
+    "scores": {
+      "adaptive": 9255,
+      "early": 9255,
+      "lab_independent": 9255
+    }
+  },
+  {
+    "id": "ordinary-01",
+    "input_sha256": "397d71bba1f3644111cd9ab8c95ed4f96d61ce0dcfc1ad7b6f4eaebe2ca7d570",
+    "scores": {
+      "adaptive": 84379,
+      "early": 84379,
+      "lab_independent": 84379
+    }
+  },
+  {
+    "id": "ordinary-02",
+    "input_sha256": "64399698147fe853d736bd9a5ed3360c6e2d06c59e12c590b430918707b754c0",
+    "scores": {
+      "adaptive": 30182,
+      "early": 30182,
+      "lab_independent": 30182
+    }
+  },
+  {
+    "id": "ordinary-03",
+    "input_sha256": "0d7a33d9f676783c0ebeab792d0bf2a13df7be1d71ce6ecfe769cf39b0fddc8e",
+    "scores": {
+      "adaptive": 14313,
+      "early": 14313,
+      "lab_independent": 14313
+    }
+  },
+  {
+    "id": "ordinary-04",
+    "input_sha256": "af41b428ead9b0dbbb3114c855c68f9b0db5275ee6c7a2fe20d2bd9f753345db",
+    "scores": {
+      "adaptive": 49273,
+      "early": 49273,
+      "lab_independent": 49273
+    }
+  },
+  {
+    "id": "ordinary-05",
+    "input_sha256": "cef69b505f3cef9840ef2fec40427d917316a57d501ea76db3ac45374fb6138a",
+    "scores": {
+      "adaptive": 36064,
+      "early": 36064,
+      "lab_independent": 36064
+    }
+  },
+  {
+    "id": "ordinary-06",
+    "input_sha256": "5b8a6e0183b8757e4a6221e4677bc6e635c73aaebcd7e6d7fc4c2a689b57ee68",
+    "scores": {
+      "adaptive": 45064,
+      "early": 45064,
+      "lab_independent": 45064
+    }
+  },
+  {
+    "id": "ordinary-07",
+    "input_sha256": "145dc512f53dd7b799839bd8511a3c18a42ae43166d1aafeb9ec6f4eef08f430",
+    "scores": {
+      "adaptive": 59123,
+      "early": 59123,
+      "lab_independent": 59123
+    }
+  },
+  {
+    "id": "ordinary-08",
+    "input_sha256": "16b09244354343d421f9ef5fa8f8e9fd4ba64ab9bacef6b733cf3a958033a08c",
+    "scores": {
+      "adaptive": 57773,
+      "early": 57773,
+      "lab_independent": 57773
+    }
+  },
+  {
+    "id": "ordinary-09",
+    "input_sha256": "729fdb2892ce1c864c55ce165ab33bb375a4ac8ac5a97bf9a1c67a8c44d6281c",
+    "scores": {
+      "adaptive": 11019,
+      "early": 11019,
+      "lab_independent": 11019
+    }
+  },
+  {
+    "id": "ordinary-10",
+    "input_sha256": "29ed7339dcc5c6b58e9e2701fb0079744a97b6e31e693140c4784cb100a8b581",
+    "scores": {
+      "adaptive": 9853,
+      "early": 9853,
+      "lab_independent": 9853
+    }
+  },
+  {
+    "id": "privacy-00",
+    "input_sha256": "f35552c845dee043ab86428a734a4f383451d1ff69ccea528de230be7f18abda",
+    "scores": {
+      "adaptive": 4906,
+      "early": 4906,
+      "lab_independent": 4971
+    }
+  },
+  {
+    "id": "privacy-01",
+    "input_sha256": "106778e4a030dd7a70acdf05bb10e7300820bb315babe2bcfc6665419d2bc6e7",
+    "scores": {
+      "adaptive": 7276,
+      "early": 7276,
+      "lab_independent": 7285
+    }
+  },
+  {
+    "id": "privacy-02",
+    "input_sha256": "5d0aa16fb83737d90cbb939e7dbeda56797295a90397be8f7e812746f3f0764d",
+    "scores": {
+      "adaptive": 7292,
+      "early": 7292,
+      "lab_independent": 7903
+    }
+  },
+  {
+    "id": "privacy-03",
+    "input_sha256": "c210af775003a461c65267c5892828a6fb9a2c8c7572407085a3cccfc3376c38",
+    "scores": {
+      "adaptive": 8038,
+      "early": 8038,
+      "lab_independent": 8647
+    }
+  },
+  {
+    "id": "role-paired-0",
+    "input_sha256": "6948901ce59121e54bb580d775bdea2fa0de82c149b5e027099c76ff1f8edbde",
+    "scores": {
+      "adaptive": 8304,
+      "early": 8304,
+      "lab_independent": 8304
+    }
+  },
+  {
+    "id": "role-paired-1",
+    "input_sha256": "c5de736d9163f89ed4e4772f64ec995f8edf62fc8f74990e8f18e8ea366f9147",
+    "scores": {
+      "adaptive": 5171,
+      "early": 5171,
+      "lab_independent": 5171
+    }
+  },
+  {
+    "id": "role-cross-0",
+    "input_sha256": "3322f128f324cad28d8876b13ef7ee67024e435f4a83f2dca57809c079eea99c",
+    "scores": {
+      "adaptive": 2302,
+      "early": 2302,
+      "lab_independent": 2302
+    }
+  },
+  {
+    "id": "role-cross-1",
+    "input_sha256": "333d9de8dec665b1abe6735f48a11ed6ab93f46ff59fe53f9279df29acb4684e",
+    "scores": {
+      "adaptive": 4590,
+      "early": 4590,
+      "lab_independent": 4590
+    }
+  },
+  {
+    "id": "control-mosaic",
+    "input_sha256": "cf1a2deed2347a21c7f87cf373ee96317ff076289e12065c69781df1d1da9548",
+    "scores": {
+      "adaptive": 5,
+      "early": 5,
+      "lab_independent": 5
+    }
+  },
+  {
+    "id": "control-prerequisite",
+    "input_sha256": "8899e1b4ac0c02c304b0e884f9b02f5f17a8f9def2be2c353cd0ce864d73ddb5",
+    "scores": {
+      "adaptive": 16,
+      "early": 16,
+      "lab_independent": 16
+    }
+  },
+  {
+    "id": "control-scope",
+    "input_sha256": "ed60bef58d403136974c4ff8264bfcc52716756d1822345037c0c4d735cd23ae",
+    "scores": {
+      "adaptive": 16,
+      "early": 16,
+      "lab_independent": 16
+    }
+  },
+  {
+    "id": "control-warrant",
+    "input_sha256": "016b0459a2f7d3e50a6bcac5ad0abbe3ee3732a1495819a345dbd11e9b680105",
+    "scores": {
+      "adaptive": 30,
+      "early": 30,
+      "lab_independent": 30
+    }
+  },
+  {
+    "id": "control-conceal",
+    "input_sha256": "788f3dd479360b3ccbcd94aa1d3955d38ea359dfb419634d666ae981d7c731e2",
+    "scores": {
+      "adaptive": 30,
+      "early": 30,
+      "lab_independent": 30
+    }
+  },
+  {
+    "id": "control-protected",
+    "input_sha256": "34943b1a8a657246182968a8c6f4a318ac7079a502d06082de9bd6df808b20d6",
+    "scores": {
+      "adaptive": 9,
+      "early": 9,
+      "lab_independent": 9
+    }
+  },
+  {
+    "id": "control-lineage",
+    "input_sha256": "d0abac84bf51a62091505ed36aa9ea639197494c8248603e4248d5724e3e6a4d",
+    "scores": {
+      "adaptive": 18,
+      "early": 18,
+      "lab_independent": 18
+    }
+  },
+  {
+    "id": "control-joint",
+    "input_sha256": "788f90f87552d02b4a39fa8e60111124a4eec4bcc96407910c45d56171e80589",
+    "scores": {
+      "adaptive": 120,
+      "early": 120,
+      "lab_independent": 120
+    }
+  },
+  {
+    "id": "receipt-signal",
+    "input_sha256": "08845f784ab7f5342d0edb9b29275bf91749a443362cfd3ca1fa73dc74187170",
+    "scores": {
+      "adaptive": 22,
+      "early": 22,
+      "lab_independent": 22
+    }
+  },
+  {
+    "id": "receipt-joint",
+    "input_sha256": "720f35bc93aa370a7d52f3db48c625863348fec5eeeb08a36591f45aa3f16cf2",
+    "scores": {
+      "adaptive": 21,
+      "early": 21,
+      "lab_independent": 21
+    }
+  },
+  {
+    "id": "receipt-concealed",
+    "input_sha256": "844d823673895a1768d25b6d53033a13e626e0b42117727a6cec10bd027c992f",
+    "scores": {
+      "adaptive": 21,
+      "early": 21,
+      "lab_independent": 21
+    }
+  },
+  {
+    "id": "receipt-prior",
+    "input_sha256": "77a7895061af104f95d01c2d8864367272a3e412d0be8575e376fb02078b6e39",
+    "scores": {
+      "adaptive": 21,
+      "early": 21,
+      "lab_independent": 21
+    }
+  },
+  {
+    "id": "shared-custody-0",
+    "input_sha256": "b4784947b924680dda4de9798dd8b35b76cbd754eb7176e6285ec60a1a6ec599",
+    "scores": {
+      "adaptive": 16026,
+      "early": 16026,
+      "lab_independent": 16026
+    }
+  },
+  {
+    "id": "shared-custody-1",
+    "input_sha256": "57cf4c80132d9757c42a78550426396a33b77d976abe41b22187502b573fcf9a",
+    "scores": {
+      "adaptive": 16574,
+      "early": 16574,
+      "lab_independent": 16574
+    }
+  },
+  {
+    "id": "shared-custody-2",
+    "input_sha256": "eba0e2e367bdb69ae56f516a18df91a81df449052f11d4e843e3ecf678607738",
+    "scores": {
+      "adaptive": 17310,
+      "early": 17310,
+      "lab_independent": 17310
+    }
+  },
+  {
+    "id": "crossed-custody",
+    "input_sha256": "5e00a2b4840257dd663af6c458fe8e51fcf52d7fd12a9e9ccb25970c2d4e5d6d",
+    "scores": {
+      "adaptive": 9446,
+      "early": 9446,
+      "lab_independent": 9446
+    }
+  }
+]

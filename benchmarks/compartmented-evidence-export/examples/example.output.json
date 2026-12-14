@@ -1,0 +1,368 @@
+{
+  "adaptive": {
+    "cost": 54,
+    "encoding": {
+      "lab": {
+        "analysis": 0,
+        "survey": 0
+      },
+      "reviewer": {
+        "clearance": 0
+      },
+      "reply": {
+        "analysis": [
+          0,
+          0
+        ],
+        "survey": [
+          0,
+          0
+        ]
+      }
+    },
+    "tree": [
+      {
+        "key": [
+          "intake-room",
+          "custodian",
+          0,
+          0,
+          0
+        ],
+        "question": 0,
+        "branches": [
+          {
+            "observation": [
+              "intake-room",
+              "custodian",
+              0,
+              0,
+              0,
+              0
+            ],
+            "bundle": "timeline",
+            "next": [
+              {
+                "key": [
+                  "custody-room",
+                  "custodian",
+                  0,
+                  0,
+                  0
+                ],
+                "question": 0,
+                "branches": [
+                  {
+                    "observation": [
+                      "custody-room",
+                      "custodian",
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "bundle": "corroboration",
+                    "next": [
+                      {
+                        "key": [
+                          "custody-room",
+                          "custodian",
+                          0,
+                          0,
+                          0
+                        ],
+                        "question": 0,
+                        "branches": [
+                          {
+                            "observation": [
+                              "custody-room",
+                              "custodian",
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "bundle": "corroboration",
+                            "next": null
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "activation": [
+      [
+        [
+          "custodian",
+          0,
+          "desk"
+        ],
+        0
+      ],
+      [
+        [
+          "custodian",
+          1,
+          "desk"
+        ],
+        0
+      ],
+      [
+        [
+          "custodian",
+          2,
+          "desk"
+        ],
+        0
+      ]
+    ]
+  },
+  "early": {
+    "cost": 54,
+    "encoding": {
+      "lab": {
+        "analysis": 0,
+        "survey": 0
+      },
+      "reviewer": {
+        "clearance": 0
+      },
+      "reply": {
+        "analysis": [
+          0,
+          0
+        ],
+        "survey": [
+          0,
+          0
+        ]
+      }
+    },
+    "tree": [
+      {
+        "key": [
+          "intake-room",
+          "custodian",
+          0,
+          0
+        ],
+        "question": 0,
+        "branches": [
+          {
+            "observation": [
+              "intake-room",
+              "custodian",
+              0,
+              0,
+              0,
+              0
+            ],
+            "bundle": "timeline",
+            "next": [
+              {
+                "key": [
+                  "custody-room",
+                  "custodian",
+                  0,
+                  0
+                ],
+                "question": 0,
+                "branches": [
+                  {
+                    "observation": [
+                      "custody-room",
+                      "custodian",
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "bundle": "corroboration",
+                    "next": [
+                      {
+                        "key": [
+                          "custody-room",
+                          "custodian",
+                          0,
+                          0
+                        ],
+                        "question": 0,
+                        "branches": [
+                          {
+                            "observation": [
+                              "custody-room",
+                              "custodian",
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "bundle": "corroboration",
+                            "next": null
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "activation": [
+      [
+        [
+          "custodian",
+          0,
+          "desk"
+        ],
+        0
+      ],
+      [
+        [
+          "custodian",
+          1,
+          "desk"
+        ],
+        0
+      ],
+      [
+        [
+          "custodian",
+          2,
+          "desk"
+        ],
+        0
+      ]
+    ]
+  },
+  "lab_independent": {
+    "cost": 54,
+    "encoding": {
+      "lab": {
+        "analysis": 0,
+        "survey": 0
+      },
+      "reviewer": {
+        "clearance": 0
+      },
+      "reply": {
+        "analysis": [
+          0,
+          0
+        ],
+        "survey": [
+          0,
+          0
+        ]
+      }
+    },
+    "tree": [
+      {
+        "key": [
+          "intake-room",
+          "custodian",
+          0,
+          0
+        ],
+        "question": 0,
+        "branches": [
+          {
+            "observation": [
+              "intake-room",
+              "custodian",
+              0,
+              0,
+              0,
+              0
+            ],
+            "bundle": "timeline",
+            "next": [
+              {
+                "key": [
+                  "custody-room",
+                  "custodian",
+                  0,
+                  0
+                ],
+                "question": 0,
+                "branches": [
+                  {
+                    "observation": [
+                      "custody-room",
+                      "custodian",
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "bundle": "corroboration",
+                    "next": [
+                      {
+                        "key": [
+                          "custody-room",
+                          "custodian",
+                          0,
+                          0
+                        ],
+                        "question": 0,
+                        "branches": [
+                          {
+                            "observation": [
+                              "custody-room",
+                              "custodian",
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "bundle": "corroboration",
+                            "next": null
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "activation": [
+      [
+        [
+          "custodian",
+          0,
+          "desk"
+        ],
+        0
+      ],
+      [
+        [
+          "custodian",
+          1,
+          "desk"
+        ],
+        0
+      ],
+      [
+        [
+          "custodian",
+          2,
+          "desk"
+        ],
+        0
+      ]
+    ]
+  }
+}
