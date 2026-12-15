@@ -1,4 +1,0 @@
-{"case": "receipt-signal", "status": "pass", "scores": {"adaptive": 22, "early": 22, "lab_independent": 22}, "elapsed_seconds": 0.917447}
-{"case": "receipt-joint", "status": "pass", "scores": {"adaptive": 21, "early": 21, "lab_independent": 21}, "elapsed_seconds": 0.616116}
-{"case": "receipt-concealed", "status": "pass", "scores": {"adaptive": 21, "early": 21, "lab_independent": 21}, "elapsed_seconds": 0.717321}
-{"case": "receipt-prior", "status": "pass", "scores": {"adaptive": 21, "early": 21, "lab_independent": 21}, "elapsed_seconds": 0.917266}

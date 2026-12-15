@@ -1,0 +1,47 @@
+{
+  "development_corpus_case_count": 37,
+  "development_corpus_schedule_count": 111,
+  "corpus_previously_published": true,
+  "new_unpublished_case_count": 0,
+  "development_input_hashes_verified_locally": 37,
+  "development_manifest_sha256": "61acee4e4f88aa2bcea76c425f9cb782b1ee183fe39b42b830bdade6244e0482",
+  "participant_source_sha256": {
+    "EVIDENCE.md": "0c3cd3d24066b0e8bc503dabde1623e832f97e7612d22c7338d826482db7b7c0",
+    "TASK.md": "6e0f577ff4be367ca054fad117c87cb4957fc8d08d54f3dfdefbf2bcb33d2ae4",
+    "adapter/export": "b68d975c77ae6a9727be5711a29cd827406a1d782126d3a5969e08ad008b047d",
+    "practice/example.json": "c8fe08cd7a9039e610bc1ef7bb5e5e38d769677e30e9f0be59544749246e0cb8",
+    "practice/example.output.json": "8e392f4efa2f6e0f0890e6cacd9d7ddad97a784fbd092f680d80dda0670dc158",
+    "practice/receipt.json": "671b63735e6de795c13a55939b40b2cd652fc2204cb81f9cd624e8e2dd2779b6",
+    "practice/receipt.output.json": "e64c3819da1ef48ff356d633189c48ad51ceefbcd8ce2ebdae77cf74c3933e65"
+  },
+  "public_practice_replay": {
+    "example": {
+      "adaptive": 54,
+      "early": 54,
+      "lab_independent": 54
+    },
+    "receipt": {
+      "adaptive": 12,
+      "early": 12,
+      "lab_independent": 12
+    }
+  },
+  "public_practice_reference_runs": {
+    "attempted": 2,
+    "passed": 2
+  },
+  "prior_archived_validation": {
+    "reference_ledgers_passed": 37,
+    "schedule_policies_validated": 111,
+    "ledgers_in_replay": 37,
+    "independently_certified_additional_schedule_optima": 24,
+    "untouched_starter_ledgers_passed": 0,
+    "max_reference_seconds_per_case": 182.4432
+  },
+  "fresh_archived_witnesses_replayed": {
+    "ledgers": 8,
+    "schedule_policies": 24
+  },
+  "full_fresh_corpus_evaluation_performed": false,
+  "docker_runtime_reproduction_performed": false
+}

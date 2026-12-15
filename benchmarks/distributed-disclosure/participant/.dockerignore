@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!TASK.md
+!EVIDENCE.md
+!adapter/
+!adapter/**
+!practice/
+!practice/**
