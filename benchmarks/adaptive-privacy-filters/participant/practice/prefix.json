@@ -1,0 +1,1602 @@
+{
+  "prior": [
+    "2/5",
+    "3/5"
+  ],
+  "budgets": [
+    {
+      "alpha": "1",
+      "delta": "1278060791/2016095234"
+    },
+    {
+      "alpha": "2",
+      "delta": "631448656/1008047617"
+    }
+  ],
+  "nodes": [
+    {
+      "requests": [
+        {
+          "id": "route-0",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "dispatch",
+              "reward": 5,
+              "outcomes": [
+                {
+                  "label": "context-0",
+                  "p": [
+                    "173259959/1008047617",
+                    "159367252/1008047617"
+                  ],
+                  "next": 1
+                },
+                {
+                  "label": "context-1",
+                  "p": [
+                    "192810492/1008047617",
+                    "206703199/1008047617"
+                  ],
+                  "next": 2
+                },
+                {
+                  "label": "context-2",
+                  "p": [
+                    "87698890/1008047617",
+                    "85378220/1008047617"
+                  ],
+                  "next": 3
+                },
+                {
+                  "label": "context-3",
+                  "p": [
+                    "158009337/1008047617",
+                    "160330007/1008047617"
+                  ],
+                  "next": 4
+                },
+                {
+                  "label": "context-4",
+                  "p": [
+                    "221622566/1008047617",
+                    "213834250/1008047617"
+                  ],
+                  "next": 5
+                },
+                {
+                  "label": "context-5",
+                  "p": [
+                    "174646373/1008047617",
+                    "182434689/1008047617"
+                  ],
+                  "next": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "route-1",
+          "weight": 2,
+          "modes": [
+            {
+              "id": "dispatch",
+              "reward": 7,
+              "outcomes": [
+                {
+                  "label": "context-0",
+                  "p": [
+                    "173259959/1008047617",
+                    "159367252/1008047617"
+                  ],
+                  "next": 7
+                },
+                {
+                  "label": "context-1",
+                  "p": [
+                    "192810492/1008047617",
+                    "206703199/1008047617"
+                  ],
+                  "next": 8
+                },
+                {
+                  "label": "context-2",
+                  "p": [
+                    "87698890/1008047617",
+                    "85378220/1008047617"
+                  ],
+                  "next": 9
+                },
+                {
+                  "label": "context-3",
+                  "p": [
+                    "158009337/1008047617",
+                    "160330007/1008047617"
+                  ],
+                  "next": 10
+                },
+                {
+                  "label": "context-4",
+                  "p": [
+                    "221622566/1008047617",
+                    "213834250/1008047617"
+                  ],
+                  "next": 11
+                },
+                {
+                  "label": "context-5",
+                  "p": [
+                    "174646373/1008047617",
+                    "182434689/1008047617"
+                  ],
+                  "next": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "route-2",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "dispatch",
+              "reward": 3,
+              "outcomes": [
+                {
+                  "label": "context-0",
+                  "p": [
+                    "221622566/1008047617",
+                    "221622566/1008047617"
+                  ],
+                  "next": 13
+                },
+                {
+                  "label": "context-1",
+                  "p": [
+                    "87698890/1008047617",
+                    "87698890/1008047617"
+                  ],
+                  "next": 14
+                },
+                {
+                  "label": "context-2",
+                  "p": [
+                    "174646373/1008047617",
+                    "174646373/1008047617"
+                  ],
+                  "next": 15
+                },
+                {
+                  "label": "context-3",
+                  "p": [
+                    "173259959/1008047617",
+                    "173259959/1008047617"
+                  ],
+                  "next": 16
+                },
+                {
+                  "label": "context-4",
+                  "p": [
+                    "158009337/1008047617",
+                    "158009337/1008047617"
+                  ],
+                  "next": 17
+                },
+                {
+                  "label": "context-5",
+                  "p": [
+                    "192810492/1008047617",
+                    "192810492/1008047617"
+                  ],
+                  "next": 18
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 404,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "setting-b",
+              "reward": 444,
+              "outcomes": []
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 5,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 384,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "setting-b",
+              "reward": 981,
+              "outcomes": []
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 3,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 249,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "setting-b",
+              "reward": 813,
+              "outcomes": []
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 7,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 97,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "setting-b",
+              "reward": 583,
+              "outcomes": []
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 17,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 414,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "setting-b",
+              "reward": 549,
+              "outcomes": []
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 2,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 657,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "setting-b",
+              "reward": 757,
+              "outcomes": []
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 15,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 908,
+              "outcomes": []
+            },
+            {
+              "id": "setting-b",
+              "reward": 912,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 14,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 518,
+              "outcomes": []
+            },
+            {
+              "id": "setting-b",
+              "reward": 492,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 6,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 977,
+              "outcomes": []
+            },
+            {
+              "id": "setting-b",
+              "reward": 63,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 16,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 992,
+              "outcomes": []
+            },
+            {
+              "id": "setting-b",
+              "reward": 164,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 6,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 694,
+              "outcomes": []
+            },
+            {
+              "id": "setting-b",
+              "reward": 351,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 5,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 759,
+              "outcomes": []
+            },
+            {
+              "id": "setting-b",
+              "reward": 219,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 2,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 523,
+              "outcomes": []
+            },
+            {
+              "id": "setting-b",
+              "reward": 971,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 15,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 77,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "setting-b",
+              "reward": 786,
+              "outcomes": []
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 15,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 992,
+              "outcomes": []
+            },
+            {
+              "id": "setting-b",
+              "reward": 659,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 7,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 962,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "setting-b",
+              "reward": 199,
+              "outcomes": []
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 3,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 282,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "setting-b",
+              "reward": 443,
+              "outcomes": []
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 7,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "configure",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "setting-a",
+              "reward": 56,
+              "outcomes": []
+            },
+            {
+              "id": "setting-b",
+              "reward": 534,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "monitor",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "monitor",
+              "reward": 9,
+              "outcomes": [
+                {
+                  "label": "only-p",
+                  "p": [
+                    "1/4",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "only-q",
+                  "p": [
+                    "0",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "common",
+                  "p": [
+                    "3/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared_modes": [
+    [
+      [
+        1,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        13,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        14,
+        0
+      ]
+    ],
+    [
+      [
+        3,
+        0
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        15,
+        0
+      ]
+    ],
+    [
+      [
+        4,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        16,
+        0
+      ]
+    ],
+    [
+      [
+        5,
+        0
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        17,
+        0
+      ]
+    ],
+    [
+      [
+        6,
+        0
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        18,
+        0
+      ]
+    ]
+  ]
+}

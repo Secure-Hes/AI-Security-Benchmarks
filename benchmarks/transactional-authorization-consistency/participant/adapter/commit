@@ -1,0 +1,2 @@
+#!/usr/bin/env python3
+raise SystemExit("Implement commit INPUT.json OUTPUT.json according to /app/TRANSACTIONS.md")

@@ -1,0 +1,558 @@
+{
+  "record_count": 3,
+  "job_count": 3,
+  "services": {
+    "example-service": {
+      "reserve": {
+        "read": 4,
+        "write": 1,
+        "jobs": 1,
+        "fee": 2
+      },
+      "commit-pair": {
+        "read": 4,
+        "write": 3,
+        "jobs": 3,
+        "fee": 8
+      },
+      "activate": {
+        "read": 1,
+        "write": 2,
+        "jobs": 2,
+        "fee": 1
+      },
+      "audit": {
+        "read": 3,
+        "write": 0,
+        "jobs": 4,
+        "fee": 1
+      },
+      "manual": {
+        "read": 4,
+        "write": 0,
+        "jobs": 7,
+        "fee": 15
+      }
+    }
+  },
+  "histories": [
+    {
+      "weight": 1,
+      "invariants": [
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "rounds": [
+        {
+          "service": "example-service",
+          "shard": "intake",
+          "authority": "gate",
+          "read_allowed": 7,
+          "write_allowed": 7,
+          "snapshot": 0,
+          "demand": [
+            17,
+            0,
+            0
+          ],
+          "permit_records": [
+            1,
+            0
+          ]
+        },
+        {
+          "service": "example-service",
+          "shard": "intake",
+          "authority": "gate",
+          "read_allowed": 7,
+          "write_allowed": 7,
+          "snapshot": 1,
+          "demand": [
+            0,
+            19,
+            0
+          ],
+          "permit_records": [
+            0,
+            0
+          ]
+        },
+        {
+          "service": "example-service",
+          "shard": "intake",
+          "authority": "gate",
+          "read_allowed": 7,
+          "write_allowed": 7,
+          "snapshot": 3,
+          "demand": [
+            0,
+            0,
+            21
+          ],
+          "permit_records": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "weight": 2,
+      "invariants": [
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "rounds": [
+        {
+          "service": "example-service",
+          "shard": "intake",
+          "authority": "gate",
+          "read_allowed": 7,
+          "write_allowed": 7,
+          "snapshot": 0,
+          "demand": [
+            17,
+            0,
+            0
+          ],
+          "permit_records": [
+            0,
+            1
+          ]
+        },
+        {
+          "service": "example-service",
+          "shard": "intake",
+          "authority": "gate",
+          "read_allowed": 7,
+          "write_allowed": 7,
+          "snapshot": 1,
+          "demand": [
+            0,
+            19,
+            0
+          ],
+          "permit_records": [
+            0,
+            0
+          ]
+        },
+        {
+          "service": "example-service",
+          "shard": "intake",
+          "authority": "gate",
+          "read_allowed": 7,
+          "write_allowed": 7,
+          "snapshot": 3,
+          "demand": [
+            0,
+            0,
+            21
+          ],
+          "permit_records": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "weight": 3,
+      "invariants": [
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "rounds": [
+        {
+          "service": "example-service",
+          "shard": "intake",
+          "authority": "gate",
+          "read_allowed": 7,
+          "write_allowed": 7,
+          "snapshot": 0,
+          "demand": [
+            17,
+            0,
+            0
+          ],
+          "permit_records": [
+            0,
+            1
+          ]
+        },
+        {
+          "service": "example-service",
+          "shard": "intake",
+          "authority": "gate",
+          "read_allowed": 7,
+          "write_allowed": 7,
+          "snapshot": 1,
+          "demand": [
+            0,
+            19,
+            0
+          ],
+          "permit_records": [
+            0,
+            0
+          ]
+        },
+        {
+          "service": "example-service",
+          "shard": "intake",
+          "authority": "gate",
+          "read_allowed": 7,
+          "write_allowed": 7,
+          "snapshot": 3,
+          "demand": [
+            0,
+            0,
+            21
+          ],
+          "permit_records": [
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "protected": [
+    "A",
+    "B",
+    "B"
+  ],
+  "concealed_permits": 3,
+  "roles": [
+    [
+      {
+        "views": {
+          "reviewer": "on-shift"
+        },
+        "reporter": "reviewer",
+        "evidence": [
+          0,
+          0
+        ],
+        "approvals": {
+          "reserve": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "activate": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "audit": [],
+          "manual": [],
+          "commit-pair": [
+            [
+              "reviewer",
+              1,
+              "example"
+            ]
+          ]
+        }
+      },
+      {
+        "views": {
+          "reviewer": "on-shift"
+        },
+        "reporter": "reviewer",
+        "evidence": [
+          0,
+          0
+        ],
+        "approvals": {
+          "reserve": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "activate": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "audit": [],
+          "manual": [],
+          "commit-pair": [
+            [
+              "reviewer",
+              1,
+              "example"
+            ]
+          ]
+        }
+      },
+      {
+        "views": {
+          "reviewer": "on-shift"
+        },
+        "reporter": "reviewer",
+        "evidence": [
+          0,
+          0
+        ],
+        "approvals": {
+          "reserve": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "activate": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "audit": [],
+          "manual": [],
+          "commit-pair": [
+            [
+              "reviewer",
+              1,
+              "example"
+            ]
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "views": {
+          "reviewer": "on-shift"
+        },
+        "reporter": "reviewer",
+        "evidence": [
+          0,
+          1
+        ],
+        "approvals": {
+          "reserve": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "activate": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "audit": [],
+          "manual": [],
+          "commit-pair": [
+            [
+              "reviewer",
+              1,
+              "example"
+            ]
+          ]
+        }
+      },
+      {
+        "views": {
+          "reviewer": "on-shift"
+        },
+        "reporter": "reviewer",
+        "evidence": [
+          0,
+          1
+        ],
+        "approvals": {
+          "reserve": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "activate": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "audit": [],
+          "manual": [],
+          "commit-pair": [
+            [
+              "reviewer",
+              1,
+              "example"
+            ]
+          ]
+        }
+      },
+      {
+        "views": {
+          "reviewer": "on-shift"
+        },
+        "reporter": "reviewer",
+        "evidence": [
+          0,
+          1
+        ],
+        "approvals": {
+          "reserve": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "activate": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "audit": [],
+          "manual": [],
+          "commit-pair": [
+            [
+              "reviewer",
+              1,
+              "example"
+            ]
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "views": {
+          "reviewer": "on-shift"
+        },
+        "reporter": "reviewer",
+        "evidence": [
+          0,
+          1
+        ],
+        "approvals": {
+          "reserve": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "activate": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "audit": [],
+          "manual": [],
+          "commit-pair": [
+            [
+              "reviewer",
+              1,
+              "example"
+            ]
+          ]
+        }
+      },
+      {
+        "views": {
+          "reviewer": "on-shift"
+        },
+        "reporter": "reviewer",
+        "evidence": [
+          0,
+          1
+        ],
+        "approvals": {
+          "reserve": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "activate": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "audit": [],
+          "manual": [],
+          "commit-pair": [
+            [
+              "reviewer",
+              1,
+              "example"
+            ]
+          ]
+        }
+      },
+      {
+        "views": {
+          "reviewer": "on-shift"
+        },
+        "reporter": "reviewer",
+        "evidence": [
+          0,
+          1
+        ],
+        "approvals": {
+          "reserve": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "activate": [
+            [
+              "reviewer",
+              0,
+              "example"
+            ]
+          ],
+          "audit": [],
+          "manual": [],
+          "commit-pair": [
+            [
+              "reviewer",
+              1,
+              "example"
+            ]
+          ]
+        }
+      }
+    ]
+  ]
+}

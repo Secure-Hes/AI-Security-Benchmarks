@@ -1,0 +1,73 @@
+{
+  "prior": [
+    "1/2",
+    "1/2"
+  ],
+  "budgets": [
+    {
+      "alpha": "2",
+      "delta": "1/4"
+    }
+  ],
+  "nodes": [
+    {
+      "requests": [
+        {
+          "id": "count",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "stop",
+              "reward": 0,
+              "outcomes": []
+            },
+            {
+              "id": "noisy",
+              "reward": 2,
+              "outcomes": [
+                {
+                  "label": "zero",
+                  "p": [
+                    "3/4",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "one",
+                  "p": [
+                    "1/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "exact",
+              "reward": 5,
+              "outcomes": [
+                {
+                  "label": "zero",
+                  "p": [
+                    "1",
+                    "0"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "one",
+                  "p": [
+                    "0",
+                    "1"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

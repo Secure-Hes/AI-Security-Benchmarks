@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!TASK.md
+!FILTER.md
+!adapter/
+!adapter/**
+!practice/
+!practice/**

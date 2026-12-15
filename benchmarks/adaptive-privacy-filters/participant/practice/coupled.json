@@ -1,0 +1,244 @@
+{
+  "prior": [
+    "1/2",
+    "1/2"
+  ],
+  "budgets": [
+    {
+      "alpha": "1",
+      "delta": "1/4"
+    }
+  ],
+  "nodes": [
+    {
+      "requests": [
+        {
+          "id": "route-A",
+          "weight": 3,
+          "modes": [
+            {
+              "id": "route",
+              "reward": 0,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1/2",
+                    "1/2"
+                  ],
+                  "next": 1
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "1/2",
+                    "1/2"
+                  ],
+                  "next": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "route-B",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "route",
+              "reward": 0,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "1/2",
+                    "1/2"
+                  ],
+                  "next": 3
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "1/2",
+                    "1/2"
+                  ],
+                  "next": 4
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "measurement",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "plain",
+              "reward": 2,
+              "outcomes": []
+            },
+            {
+              "id": "protected",
+              "reward": 25,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "3/4",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "1/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "measurement",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "plain",
+              "reward": 2,
+              "outcomes": []
+            },
+            {
+              "id": "protected",
+              "reward": 12,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "3/4",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "1/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "measurement",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "plain",
+              "reward": 20,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "3/4",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "1/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "protected",
+              "reward": 2,
+              "outcomes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requests": [
+        {
+          "id": "measurement",
+          "weight": 1,
+          "modes": [
+            {
+              "id": "plain",
+              "reward": 12,
+              "outcomes": [
+                {
+                  "label": "a",
+                  "p": [
+                    "3/4",
+                    "1/4"
+                  ],
+                  "next": null
+                },
+                {
+                  "label": "b",
+                  "p": [
+                    "1/4",
+                    "3/4"
+                  ],
+                  "next": null
+                }
+              ]
+            },
+            {
+              "id": "protected",
+              "reward": 2,
+              "outcomes": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared_modes": [
+    [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      [
+        4,
+        0
+      ]
+    ]
+  ]
+}

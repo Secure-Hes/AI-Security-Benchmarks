@@ -1,0 +1,42 @@
+{
+  "policy": [
+    {
+      "node": 0,
+      "choices": [
+        "route",
+        "route"
+      ]
+    },
+    {
+      "node": 1,
+      "choices": [
+        "protected"
+      ]
+    },
+    {
+      "node": 2,
+      "choices": [
+        "plain"
+      ]
+    },
+    {
+      "node": 3,
+      "choices": [
+        "protected"
+      ]
+    },
+    {
+      "node": 4,
+      "choices": [
+        "plain"
+      ]
+    }
+  ],
+  "privacy": [
+    {
+      "forward": "1/4",
+      "reverse": "1/4"
+    }
+  ],
+  "utility": "95/8"
+}

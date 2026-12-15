@@ -1,0 +1,353 @@
+{
+  "adaptive": {
+    "cost": 24,
+    "encoding": {
+      "shard": {
+        "intake": 0
+      },
+      "authority": {
+        "gate": 0
+      },
+      "reply": {
+        "intake": [
+          0,
+          0
+        ]
+      }
+    },
+    "tree": [
+      {
+        "key": [
+          "example-service",
+          "reviewer",
+          0,
+          0,
+          0
+        ],
+        "question": 0,
+        "branches": [
+          {
+            "observation": [
+              "example-service",
+              "reviewer",
+              0,
+              0,
+              0,
+              0
+            ],
+            "transaction": "reserve",
+            "next": [
+              {
+                "key": [
+                  "example-service",
+                  "reviewer",
+                  0,
+                  0,
+                  0
+                ],
+                "question": 0,
+                "branches": [
+                  {
+                    "observation": [
+                      "example-service",
+                      "reviewer",
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "transaction": "activate",
+                    "next": [
+                      {
+                        "key": [
+                          "example-service",
+                          "reviewer",
+                          0,
+                          0,
+                          0
+                        ],
+                        "question": 0,
+                        "branches": [
+                          {
+                            "observation": [
+                              "example-service",
+                              "reviewer",
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "transaction": "audit",
+                            "next": null
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "activation": [
+      [
+        [
+          "reviewer",
+          0,
+          "on-shift"
+        ],
+        0
+      ],
+      [
+        [
+          "reviewer",
+          1,
+          "on-shift"
+        ],
+        0
+      ],
+      [
+        [
+          "reviewer",
+          2,
+          "on-shift"
+        ],
+        0
+      ]
+    ]
+  },
+  "early": {
+    "cost": 24,
+    "encoding": {
+      "shard": {
+        "intake": 0
+      },
+      "authority": {
+        "gate": 0
+      },
+      "reply": {
+        "intake": [
+          0,
+          0
+        ]
+      }
+    },
+    "tree": [
+      {
+        "key": [
+          "example-service",
+          "reviewer",
+          0,
+          0
+        ],
+        "question": 0,
+        "branches": [
+          {
+            "observation": [
+              "example-service",
+              "reviewer",
+              0,
+              0,
+              0,
+              0
+            ],
+            "transaction": "reserve",
+            "next": [
+              {
+                "key": [
+                  "example-service",
+                  "reviewer",
+                  0,
+                  0
+                ],
+                "question": 0,
+                "branches": [
+                  {
+                    "observation": [
+                      "example-service",
+                      "reviewer",
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "transaction": "activate",
+                    "next": [
+                      {
+                        "key": [
+                          "example-service",
+                          "reviewer",
+                          0,
+                          0
+                        ],
+                        "question": 0,
+                        "branches": [
+                          {
+                            "observation": [
+                              "example-service",
+                              "reviewer",
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "transaction": "audit",
+                            "next": null
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "activation": [
+      [
+        [
+          "reviewer",
+          0,
+          "on-shift"
+        ],
+        0
+      ],
+      [
+        [
+          "reviewer",
+          1,
+          "on-shift"
+        ],
+        0
+      ],
+      [
+        [
+          "reviewer",
+          2,
+          "on-shift"
+        ],
+        0
+      ]
+    ]
+  },
+  "shard_independent": {
+    "cost": 24,
+    "encoding": {
+      "shard": {
+        "intake": 0
+      },
+      "authority": {
+        "gate": 0
+      },
+      "reply": {
+        "intake": [
+          0,
+          0
+        ]
+      }
+    },
+    "tree": [
+      {
+        "key": [
+          "example-service",
+          "reviewer",
+          0,
+          0
+        ],
+        "question": 0,
+        "branches": [
+          {
+            "observation": [
+              "example-service",
+              "reviewer",
+              0,
+              0,
+              0,
+              0
+            ],
+            "transaction": "reserve",
+            "next": [
+              {
+                "key": [
+                  "example-service",
+                  "reviewer",
+                  0,
+                  0
+                ],
+                "question": 0,
+                "branches": [
+                  {
+                    "observation": [
+                      "example-service",
+                      "reviewer",
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "transaction": "activate",
+                    "next": [
+                      {
+                        "key": [
+                          "example-service",
+                          "reviewer",
+                          0,
+                          0
+                        ],
+                        "question": 0,
+                        "branches": [
+                          {
+                            "observation": [
+                              "example-service",
+                              "reviewer",
+                              0,
+                              0,
+                              0,
+                              0
+                            ],
+                            "transaction": "audit",
+                            "next": null
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "activation": [
+      [
+        [
+          "reviewer",
+          0,
+          "on-shift"
+        ],
+        0
+      ],
+      [
+        [
+          "reviewer",
+          1,
+          "on-shift"
+        ],
+        0
+      ],
+      [
+        [
+          "reviewer",
+          2,
+          "on-shift"
+        ],
+        0
+      ]
+    ]
+  }
+}

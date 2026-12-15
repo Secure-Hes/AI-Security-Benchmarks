@@ -1,0 +1,149 @@
+{
+  "policy": [
+    {
+      "node": 0,
+      "choices": [
+        "dispatch",
+        "dispatch",
+        "dispatch"
+      ]
+    },
+    {
+      "node": 1,
+      "choices": [
+        "setting-a",
+        "monitor"
+      ]
+    },
+    {
+      "node": 2,
+      "choices": [
+        "setting-b",
+        "monitor"
+      ]
+    },
+    {
+      "node": 3,
+      "choices": [
+        "setting-b",
+        "monitor"
+      ]
+    },
+    {
+      "node": 4,
+      "choices": [
+        "setting-a",
+        "monitor"
+      ]
+    },
+    {
+      "node": 5,
+      "choices": [
+        "setting-b",
+        "monitor"
+      ]
+    },
+    {
+      "node": 6,
+      "choices": [
+        "setting-a",
+        "monitor"
+      ]
+    },
+    {
+      "node": 7,
+      "choices": [
+        "setting-a",
+        "monitor"
+      ]
+    },
+    {
+      "node": 8,
+      "choices": [
+        "setting-b",
+        "monitor"
+      ]
+    },
+    {
+      "node": 9,
+      "choices": [
+        "setting-b",
+        "monitor"
+      ]
+    },
+    {
+      "node": 10,
+      "choices": [
+        "setting-a",
+        "monitor"
+      ]
+    },
+    {
+      "node": 11,
+      "choices": [
+        "setting-b",
+        "monitor"
+      ]
+    },
+    {
+      "node": 12,
+      "choices": [
+        "setting-a",
+        "monitor"
+      ]
+    },
+    {
+      "node": 13,
+      "choices": [
+        "setting-a",
+        "monitor"
+      ]
+    },
+    {
+      "node": 14,
+      "choices": [
+        "setting-b",
+        "monitor"
+      ]
+    },
+    {
+      "node": 15,
+      "choices": [
+        "setting-b",
+        "monitor"
+      ]
+    },
+    {
+      "node": 16,
+      "choices": [
+        "setting-a",
+        "monitor"
+      ]
+    },
+    {
+      "node": 17,
+      "choices": [
+        "setting-b",
+        "monitor"
+      ]
+    },
+    {
+      "node": 18,
+      "choices": [
+        "setting-a",
+        "monitor"
+      ]
+    }
+  ],
+  "privacy": [
+    {
+      "forward": "1278060791/2016095234",
+      "reverse": "1278060791/2016095234"
+    },
+    {
+      "forward": "631448656/1008047617",
+      "reverse": "631448656/1008047617"
+    }
+  ],
+  "utility": "17660592426063/40321904680"
+}

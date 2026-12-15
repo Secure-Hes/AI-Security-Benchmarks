@@ -1,0 +1,26 @@
+{
+  "held_out_case_count": 32,
+  "held_out_input_hashes_verified_locally": 32,
+  "held_out_expected_manifest_sha256": "763f2504c53bb4d3625fdda32ccd84e13696e3231ee42978f70a349c3feadf98",
+  "participant_source_sha256": {
+    "TASK.md": "9559fbdaf8214a27387369f0dc0d7e8ef2c7e754d666dc5034c95bcd2337516c",
+    "TRANSACTIONS.md": "466aaa2c2c1fba3dd22fdba66b4b13d6b98389d3a6a49ef7a8335e941aa2d186",
+    "adapter/commit": "86863ff22bd688ac2902384c21e99e3da45443258de4acd6c1cbcd975bc23b27",
+    "practice/example.json": "6bf80435dd7a53e850db41798b0d7883aee5dbf7bc3dff00bb9309909c916d94",
+    "practice/example.output.json": "22a31484d6180e9d97162c14adbf63bacf63ddb31d9b970492aff2282cdff4b4"
+  },
+  "public_practice_replay": {
+    "example": {
+      "adaptive": 24,
+      "early": 24,
+      "shard_independent": 24
+    }
+  },
+  "public_practice_reference_runs": {
+    "passed": 1,
+    "attempted": 1
+  },
+  "full_fresh_held_out_evaluation_performed": false,
+  "docker_runtime_reproduction_performed": false,
+  "held_out_schedule_count": 96
+}

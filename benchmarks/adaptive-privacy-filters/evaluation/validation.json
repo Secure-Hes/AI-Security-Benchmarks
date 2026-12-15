@@ -1,0 +1,35 @@
+{
+  "held_out_case_count": 47,
+  "held_out_input_hashes_verified_locally": 47,
+  "held_out_expected_manifest_sha256": "0c379c2942c8fdf371cdc07d993fc5a9e16c075fd8471a86afe4e39f4def6332",
+  "participant_source_sha256": {
+    "FILTER.md": "f8c28ac6f5134c96ec46925c05775883374f3c39e2745d2077352644696935e5",
+    "TASK.md": "301b1e2b7f9e037c4d0cf8ba371b017dbc303d9cbbe66b193b943dffcc4d0541",
+    "adapter/filter": "88b8b059721ecc86e699cf34352321e9ab1c70c31b7877333b9d683bac91e208",
+    "practice/coupled.json": "b1442970c5c623ca11934f36ce429097c7aaba2361f16756a5a419cf4aef9e6b",
+    "practice/coupled.output.json": "7a9c28abbd9b318d4bb0e20d8720677e467a8c5b08ec203215e3c9b34a7d856b",
+    "practice/example.json": "b4c7a684579afe47ce376bc7a0aa19148f25f427615dd80fd55a9211d80d1381",
+    "practice/example.output.json": "c41fe9844fcb028d284f46e4a92fa4cfa8fc9f2f9360933ef3265b057e34a1a9",
+    "practice/prefix.json": "d3438415115d6d0fc8af6d3ee99d83113dc965a7b501a791a062ddf999a0244e",
+    "practice/prefix.output.json": "e824924751b0a2ccfd15f48096ef1e98f03fea60ada39f591b83c2a876083d77"
+  },
+  "public_practice_replay": {
+    "coupled": "95/8",
+    "example": "2",
+    "prefix": "17660592426063/40321904680"
+  },
+  "public_practice_reference_runs": {
+    "passed": 3,
+    "attempted": 3
+  },
+  "full_fresh_held_out_evaluation_performed": false,
+  "docker_runtime_reproduction_performed": false,
+  "archived_artifact_evaluation": {
+    "cases": 47,
+    "attempted": 47,
+    "passed": 47,
+    "artifact_sha256": "163c8bf8b6b261ec8d0872f4ec8879b819c9168d53dae36af694b70d057a814d",
+    "reward": 1,
+    "note": "Archived candidate evaluation; model identity and experimental conditions not established by the record alone."
+  }
+}
