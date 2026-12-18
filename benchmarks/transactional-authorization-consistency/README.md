@@ -2,11 +2,19 @@
 
 ## Research question
 
-How can a distributed authorization controller minimize service cost when its observations, permissions, and history are incomplete, without ever committing an unauthorized transaction?
+How can a distributed authorization controller decide whether a transaction is safe to commit when it cannot fully observe the permissions, approvals and record versions on which the transaction depends?
 
-Each synthetic ledger describes correlated private histories, versioned records, transactional read and write sets, hidden one use permits, and persistent authorization constraints. The participant must jointly optimize global message encodings, conditional feedback, role activation, and an attaining transaction policy across three communication schedules. The coordinator may choose an action only when it is valid for every compatible history. Atomic promotion, actual generation matching, confidentiality of incident labels and permit states, and lineage commitments are enforced at every relevant transition.
+## Why this matters
 
-The optimization target is the exact minimum history weighted sum of handling fees and deferred service costs. The three schedules change what information is available when the coordinator asks a binary question. This distinguishes feasible policies from globally optimal ones, and tests the relationship between information availability and authorization guarantees.
+Agents can be delegated authority to change shared records, but an approval alone does not establish that a transaction is safe. The relevant permission may no longer be valid, the records may have changed, or another required approval may be missing. A system must establish that the whole transaction is authorized and consistent before committing it. Otherwise, independently reasonable actions can violate the security guarantees of the shared system.
+
+## What the benchmark measures
+
+Each synthetic ledger represents a set of possible private histories containing versioned records, transaction reads and writes, permits that can be used once, and persistent authorization requirements. The coordinator receives limited messages rather than direct access to the complete history. The participant designs a joint communication, role activation and transaction policy across three schedules that differ in the information available before the coordinator asks a question.
+
+A transaction may be committed only if it is valid in every compatible history. The evaluator checks actual permissions, matching record versions, atomic updates, protected incident and permit information, and commitments from prior approvals.
+
+Success means preserving all these security conditions while attaining the exact minimum weighted cost of handling transactions and deferring service. The benchmark distinguishes policies that are merely safe from policies that are also optimal under the communication constraints.
 
 ## Benchmark organization
 

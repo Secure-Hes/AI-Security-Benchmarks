@@ -1,19 +1,25 @@
 # AI Security Benchmarks
 
-A research collection investigating security reasoning, constrained communication, privacy guarantees and exact computational evaluation of security policies.
+This collection investigates a central research question:
+
+> How can we establish and empirically validate security and privacy guarantees in networks of autonomous, interacting AI agents operating under partial information and delegated authority?
+
+The benchmarks use controlled, synthetic security scenarios to study how agents reason about authorization, confidentiality and privacy when information is distributed across participants or revealed through interaction. They isolate specific security properties so that candidate policies can be checked against formal requirements and exact computational objectives. They are building blocks for studying interacting AI agents, rather than claims about the behavior of deployed agent networks.
 
 ## Research benchmarks
 
-| Benchmark | Research question | Evidence |
+| Benchmark | Problem being studied | What success means |
 | --- | --- | --- |
-| [Distributed Disclosure under Partial Information](benchmarks/distributed-disclosure/) | How do communication constraints and global role decisions affect optimal, confidential evidence release across correlated histories? | 37 development ledgers, 111 schedule policies, 24 independently certified additional schedule optima |
-| [Transactional Authorization Consistency](benchmarks/transactional-authorization-consistency/) | How do limited communication and hidden transaction histories affect globally optimal atomic authorization decisions? | 32 held out ledgers across 96 schedule evaluations; public practice and independent checker |
-| [Adaptive Privacy Filters](benchmarks/adaptive-privacy-filters/) | Can a response policy maximize legitimate utility while respecting exact worst case privacy under adaptive requests and shared mechanism settings? | 47 held out inputs; three public practice cases and exact rational checker |
-| [TLS DNS Identity Matching](benchmarks/tls-dns-identity/) | Can a solver distinguish valid service identities from malformed or misleading certificate names? | 184 synthetic conformance cases |
+| [Distributed Disclosure under Partial Information](benchmarks/distributed-disclosure/) | A coordinator must decide what evidence can be released when different participants hold incomplete, confidential records. | Release evidence only when authorized in every compatible history, preserve confidentiality, and attain minimum disclosure and withholding cost. |
+| [Transactional Authorization Consistency](benchmarks/transactional-authorization-consistency/) | An agent must decide whether a transaction can be safely committed when approvals, permissions and record versions are distributed across participants. | Preserve authorization and data consistency in every compatible history while attaining minimum service cost. |
+| [Adaptive Privacy Filters](benchmarks/adaptive-privacy-filters/) | A service must answer useful analytical requests without revealing protected information to an analyst who adapts requests based on earlier responses. | Maximize legitimate utility while satisfying the exact privacy budgets for all permitted request strategies. |
+| [TLS DNS Identity Matching](benchmarks/tls-dns-identity/) | A system must determine whether a certificate's DNS identity matches the service it intends to contact. | Correctly accept valid matches and reject invalid matches in 184 synthetic conformance cases. |
 
 ## Flagship benchmark: Distributed Disclosure under Partial Information
 
-The benchmark jointly synthesizes shared message encodings, conditional feedback, role activation and a policy over partially observed histories. It requires evidence provenance, authorization, persistent approvals and confidentiality to hold at every reachable observation prefix while minimizing the exact weighted cost. The public participant environment, independent practice checker and validation summary are included. The complete development corpus, exact targets, reference optimizer and grading infrastructure are maintained in a separate evaluator package.
+This benchmark examines the security of a collective decision when no individual participant has the full picture. An evidence coordinator receives limited information from laboratories and clearance reviewers. The challenge is to design communication and decision policies that permit useful evidence releases without violating authorization or confidentiality in any history consistent with the information received. Three communication schedules expose how the timing and availability of information affect the minimum attainable cost.
+
+The public participant environment, independent practice checker and validation summary are included. The complete development corpus, exact targets, reference optimizer and grading infrastructure are maintained in a separate evaluator package.
 
 The archived local validation records 37 of 37 reference ledgers passed and 111 of 111 schedule policies validated. Restructuring verified all 37 input hashes, replayed the eight archived witness policies (24 schedules), and freshly solved both public practice examples. These are reference and policy validation results, not frontier model performance results.
 

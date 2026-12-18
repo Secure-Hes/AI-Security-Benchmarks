@@ -2,13 +2,19 @@
 
 ## Research question
 
-How does restricted communication between agents affect their ability to jointly synthesize an optimal disclosure policy while preserving security and privacy in every compatible history?
+How can participants with incomplete information jointly decide what evidence may be released while guaranteeing authorization and confidentiality, and how does the communication schedule affect the cost of a safe decision?
 
-This synthetic benchmark studies an evidence coordinator, laboratories, and clearance reviewers. A controller must select evidence bundles while respecting transitive provenance, actual permissions, expiring one use warrants, shared role activation, persistent lineage approvals, and cumulative confidentiality. It jointly optimizes globally shared message encodings, conditional replies, role activation, and the controller policy. Decisions must be valid in every supplied correlated history.
+## Why this matters
 
-For each communication schedule, the objective is to minimize the weighted sum of handling fees and penalties for unsubstantiated claims. Feasibility requires every authorization condition and confidentiality witness to hold at every reachable transcript prefix. The solution includes attaining encodings and a complete policy, not just the objective value.
+In a distributed system, the participant deciding whether to release evidence may not know all the facts that determine whether release is permitted. Other participants may hold those facts, but sharing them in full could itself violate confidentiality. A correct decision therefore depends on both the information exchanged and the policy used to interpret that information. This is directly relevant to AI agents that communicate and act under delegated responsibilities.
 
-The schedules differ in what information the coordinator has when choosing its binary question: both initial bits (`adaptive`), the reviewer bit only (`early`), or the laboratory bit only (`lab_independent`). Each schedule requires its own globally consistent policy.
+## What the benchmark measures
+
+The synthetic system consists of an evidence coordinator, laboratories and clearance reviewers. The coordinator must choose evidence bundles using limited messages from the other participants. A valid policy must respect the origin of evidence, actual permissions, expiring warrants that can be used once, shared role activation, persistent approvals and cumulative confidentiality. It must satisfy these requirements in every hidden history compatible with the messages received, rather than only in the history that appears most likely.
+
+The participant designs a joint policy for communication, conditional replies, role activation and evidence release. Each of three communication schedules gives the coordinator different information before it asks a question: both initial bits (`adaptive`), only the reviewer bit (`early`), or only the laboratory bit (`lab_independent`).
+
+Success requires a complete policy and the exact minimum weighted cost of handling evidence and leaving claims unsubstantiated, not simply a proposed objective value. Authorization and confidentiality are checked throughout the interaction. Comparing the three schedules isolates the influence of information availability on the cost of secure coordination.
 
 ## Benchmark organization
 

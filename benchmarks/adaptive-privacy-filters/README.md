@@ -2,11 +2,19 @@
 
 ## Research question
 
-How can an interactive service maximize legitimate utility while guaranteeing exact transcript privacy against an analyst who chooses future requests based on earlier outputs?
+How can an interactive service provide useful analytical responses while guaranteeing privacy against an analyst who uses earlier responses to decide what to ask next?
 
-The input defines two neighboring statistical worlds, public transcript trees, possible response mechanisms, legitimate request weights, and exact privacy profile budgets. The participant constructs a deterministic response filter before the hidden world is selected. The analyst can adaptively choose any allowed request, but cannot observe the hidden world or mechanism randomness. Several families impose shared mechanism settings across different histories, so locally optimal choices can conflict with a common deployment.
+## Why this matters
 
-The benchmark uses the directed hockey stick divergence at each supplied alpha (the exponentiated privacy parameter). Exact accounting propagates unnormalized neighboring world probabilities along each prefix, sums outcome contributions, and maximizes separately over adversarial requests and directions. A legitimate request distribution is used for expected utility only. The objective is maximum exact expected reward subject to all robust privacy constraints.
+Privacy guarantees for individual responses may not be sufficient to protect information across a sequence of interactions. An analyst can learn from previous answers and adapt future requests accordingly. A service must therefore account for what the complete interaction reveals, not simply whether each response appears safe in isolation. This is relevant to networks of agents that repeatedly query tools, data services or one another.
+
+## What the benchmark measures
+
+Each synthetic input specifies two neighboring statistical worlds, a tree of possible interactions, allowable response mechanisms, legitimate request weights and exact privacy budgets. The participant designs a response policy before the underlying world is selected. The policy determines how the service responds as the interaction unfolds. The analyst may choose any allowed request based on previous outputs but cannot observe the underlying world or the mechanism randomness.
+
+Some inputs require the same mechanism settings to be used across different histories, so individually acceptable choices must also work together as one deployed policy. Privacy is measured using directed hockey stick divergence at the supplied values of alpha, the exponentiated privacy parameter. Exact accounting evaluates the worst case across allowed adaptive requests in both directions between the neighboring worlds.
+
+Success requires satisfying every privacy budget while maximizing expected reward for legitimate requests. The evaluation measures the privacy and utility tradeoff of the entire response policy, rather than the apparent safety of individual answers.
 
 ## Benchmark organization
 

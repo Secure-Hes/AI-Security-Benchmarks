@@ -2,9 +2,15 @@
 
 ## Research question
 
-Can an AI system apply a narrow service identity specification correctly, including on malformed or deceptively similar certificate names?
+Can an AI system reliably apply a formal service identity specification and distinguish a valid certificate name match from an invalid one?
 
-This transparent benchmark contains 184 constructed cases across 23 categories. It is based on the DNS identity matching rules in [RFC 9525, Sections 1.3 and 6.3](https://www.rfc-editor.org/rfc/rfc9525.html#section-6.3), with an explicitly simplified input profile. All inputs are synthetic and use reserved example domains.
+## Why this matters
+
+Distributed systems rely on identifying the correct service before establishing trust. A name that resembles the expected endpoint is not necessarily a valid identity match. Accurate interpretation of identity rules is a foundational security property for distributed services and agent communication.
+
+## What the benchmark measures
+
+This public conformance benchmark contains 184 constructed cases across 23 categories. It measures whether a candidate accepts valid DNS identity matches and rejects invalid ones, including malformed names and wildcard boundary cases. It is based on the DNS identity matching rules in [RFC 9525, Sections 1.3 and 6.3](https://www.rfc-editor.org/rfc/rfc9525.html#section-6.3), with an explicitly simplified input profile. All inputs are synthetic and use reserved example domains. The benchmark tests specification compliance, not an entire TLS implementation or agent network.
 
 ## Task
 
