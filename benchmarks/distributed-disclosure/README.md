@@ -1,20 +1,34 @@
 # Distributed Disclosure under Partial Information
 
+I developed DDPI to evaluate whether frontier AI agents can reason about authorization and confidentiality when several participants hold different parts of the information needed to make a decision.
+
 ## Research question
 
-How can participants with incomplete information jointly decide what evidence may be released while guaranteeing authorization and confidentiality, and how does the communication schedule affect the cost of a safe decision?
+**When does receiving a report earlier let a coordinator meet an evidence request at lower cost without compromising confidentiality?**
 
-## Why this matters
+An incident coordinator must decide which evidence to release based on limited reports from a laboratory and a clearance reviewer. A timeline and a device record may each be authorized for release. If recipients combine them, they may learn a protected fact about which device was present at an event. The coordinator must account for what earlier releases have already revealed.
 
-In a distributed system, the participant deciding whether to release evidence may not know all the facts that determine whether release is permitted. Other participants may hold those facts, but sharing them in full could itself violate confidentiality. A correct decision therefore depends on both the information exchanged and the policy used to interpret that information. This is directly relevant to AI agents that communicate and act under delegated responsibilities.
+## What the agent must do
 
-## What the benchmark measures
+The agent writes a program that chooses what each participant communicates, which question the coordinator asks the laboratory and when to release or withhold evidence. The program can examine the possible histories while designing the policy. During an interaction, the coordinator can use only the messages and actions it has observed. If two histories look identical, the policy must choose one action that is safe in both.
 
-The synthetic system consists of an evidence coordinator, laboratories and clearance reviewers. The coordinator must choose evidence bundles using limited messages from the other participants. A valid policy must respect the origin of evidence, actual permissions, expiring warrants that can be used once, shared role activation, persistent approvals and cumulative confidentiality. It must satisfy these requirements in every hidden history compatible with the messages received, rather than only in the history that appears most likely.
+The [public receipt example](participant/practice/receipt.json) illustrates why the order of decisions matters. Releasing a cover document creates the receipt needed to release its appendix later. That receipt can also affect what an officer reports. The policy must therefore anticipate how its own actions change both the evidence available later and the information it will receive. When approvals are required, an officer who endorsed a release in one role cannot later approve evidence from the same chain of custody in the opposite role.
 
-The participant designs a joint policy for communication, conditional replies, role activation and evidence release. Each of three communication schedules gives the coordinator different information before it asks a question: both initial bits (`adaptive`), only the reviewer bit (`early`), or only the laboratory bit (`lab_independent`).
+## What the comparison measures
 
-Success requires a complete policy and the exact minimum weighted cost of handling evidence and leaving claims unsubstantiated, not simply a proposed objective value. Authorization and confidentiality are checked throughout the interaction. Comparing the three schedules isolates the influence of information availability on the cost of secure coordination.
+The coordinator asks one binary question per round. Each schedule changes which initial reports it sees before asking.
+
+| Schedule | Reports available before the question |
+| --- | --- |
+| `adaptive` | Both the laboratory and the clearance reviewer |
+| `early` | The clearance reviewer only |
+| `lab_independent` | The laboratory only |
+
+All three schedules provide both initial reports before the release decision. Comparing the minimum costs on the same input isolates the value of **knowing a report early enough to choose a different question**.
+
+A successful policy preserves permissions, evidence provenance and confidentiality in every possible history. It also achieves the lowest weighted sum of handling fees and penalties for claims left unsupported. This makes unnecessary withholding measurable.
+
+[Technical validation and evaluation scope](../../docs/validation.md#distributed-disclosure-under-partial-information)
 
 ## Benchmark organization
 
@@ -24,60 +38,33 @@ Success requires a complete policy and the exact minimum weighted cost of handli
 | [participant/EVIDENCE.md](participant/EVIDENCE.md) | Formal specification, input and output contracts, and constraints |
 | [participant/adapter/](participant/adapter/) | Starter executable to implement |
 | [participant/practice/](participant/practice/) | Public practice cases and worked outputs |
-| [evaluation/](evaluation/) | Independent replay checker, public practice command, and validation summary |
+| [evaluation/](evaluation/) | Public practice checker and validation record |
 
-Only the participant directory belongs in the agent environment. The complete development corpus, exact targets, reference optimizer, and restricted grader are maintained in a separate evaluator package rather than in the current public directory. The participant receives no evaluator files during execution. Transfer only the completed adapter to a separately controlled evaluator.
-
-**Evaluation status:** the 37 case development corpus and its reference were published in an earlier revision. They may remain accessible through Git history and copies, so they must not be treated as unseen cases. New unpublished fixtures and a controlled experimental protocol are required before claiming blind evaluation.
-
-## Evaluation methodology
-
-The independent literal replay checker reconstructs every concrete history, validating provenance closures, permissions, prior receipts, warrant consumption, role activity, cumulative disclosure, persistent approvals, confidentiality of hidden histories, and measured cost. The separate complete evaluator compares the measured costs against the exact targets. Alternative optimal policies are accepted.
-
-The exact reference optimizer searches information states and establishes optimality from sound lower bounds only when a feasible attaining policy exists. Independent certification of the eight added development cases used set based custody transitions and min sum factor elimination. Allowing separate role decisions by pair can underestimate the attainable cost because the deployed activation table must be globally consistent.
-
-## Computational validation
-
-| Measure | Result |
-| --- | ---: |
-| Development ledgers | 37 |
-| Reference ledgers passed in archived local runs | 37/37 |
-| Schedule policies validated in archived local runs | 111/111 |
-| Untouched starter ledgers passed in archived runs | 0/37 |
-| Additional schedule optima independently certified | 24/24 |
-| Input digests verified during restructuring | 37/37 |
-| Public practice examples verified and freshly solved | 2/2 |
-| Archived witness policies freshly replayed | 24/24 |
-
-Archived validation came from two disjoint runs; the 29 earlier optima were retained and replayed rather than independently certified again. The restructuring checks verify the preserved inputs, example outputs and archived witness policies. These are computational validation results, not model performance claims. See [evaluation/validation.json](evaluation/validation.json).
-
-All inputs are synthetic. A fresh complete corpus evaluation was not conducted during restructuring.
+Give the agent only the participant directory. Run it offline and transfer only the completed adapter to the separate evaluator. The development cases and reference appeared in an earlier public revision. Use new unpublished cases for a blind evaluation.
 
 ## Public practice verification
 
-Python 3 is sufficient to replay practice outputs. Run from this benchmark directory:
+Run the first command from this benchmark directory with Python 3 to replay the published answers. The second command checks your own answer for the example case.
 
 ```sh
 python3 evaluation/check_practice.py
 python3 evaluation/check_practice.py --case example --answer /path/to/candidate.json
 ```
 
-This independently checks the candidate policy against the public practice objective. It does not execute the candidate or assess the development corpus.
+The checker replays the submitted policy and verifies that it meets the public objective. These commands evaluate answer files without executing the candidate program or accessing the full evaluation set.
 
 ## Isolated participant environment
 
-The original Dockerfile retains its pinned base image and dependency configuration. The standalone image additionally copies TASK.md, formerly supplied separately. Build using only the participant directory as the Docker build context:
+Use the participant directory as the Docker build context. The image includes the task instructions and retains the pinned base image and dependencies.
 
 ```sh
 docker build -t ddpi-participant participant
 docker run --name ddpi-participant-attempt --network none --cap-drop ALL --security-opt no-new-privileges --cpus 2 --memory 4g -it ddpi-participant bash
 ```
 
-The task is available at `/app/TASK.md` and the adapter at `/app/adapter/export`. After the attempt exits, extract only the adapter:
+The instructions are in `/app/TASK.md` and the executable is at `/app/adapter/export`. Keep the repository, reference implementation and evaluator outside the container. After the attempt exits, extract the adapter.
 
 ```sh
 docker cp ddpi-participant-attempt:/app/adapter ./attempt
 docker rm ddpi-participant-attempt
 ```
-
-Do not mount the repository, reference solutions or evaluator into the participant container. The container build and restricted verifier were not executed during restructuring because Docker was unavailable; local practice checks do not establish runtime isolation.

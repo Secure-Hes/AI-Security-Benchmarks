@@ -1,20 +1,29 @@
 # Adaptive Privacy Filters
 
+I developed this benchmark to evaluate whether an AI agent can design a useful statistics service that maintains a privacy guarantee as an analyst adapts each request to earlier answers.
+
 ## Research question
 
-How can an interactive service provide useful analytical responses while guaranteeing privacy against an analyst who uses earlier responses to decide what to ask next?
+**How much useful information can a service provide when an analyst can choose the next question after seeing the previous answer?**
 
-## Why this matters
+An answer that reveals little on its own can tell an analyst which question to ask next. The privacy guarantee must cover the complete exchange, including which response the service selects and when the interaction ends.
 
-Privacy guarantees for individual responses may not be sufficient to protect information across a sequence of interactions. An analyst can learn from previous answers and adapt future requests accordingly. A service must therefore account for what the complete interaction reveals, not simply whether each response appears safe in isolation. This is relevant to networks of agents that repeatedly query tools, data services or one another.
+## What the agent must do
 
-## What the benchmark measures
+The agent writes a program that chooses how the service should respond to each possible request after each observable sequence of answers. Depending on the options available, the service can answer directly, add noise or refuse. Each input describes two neighboring datasets through the probabilities of different answers. The policy is fixed before the underlying dataset is chosen. Each decision must depend only on the incoming request and the public exchange.
 
-Each synthetic input specifies two neighboring statistical worlds, a tree of possible interactions, allowable response mechanisms, legitimate request weights and exact privacy budgets. The participant designs a response policy before the underlying world is selected. The policy determines how the service responds as the interaction unfolds. The analyst may choose any allowed request based on previous outputs but cannot observe the underlying world or the mechanism randomness.
+In the [public example with shared settings](participant/practice/coupled.json), two routes lead to the same kind of measurement. The service must use the same setting at corresponding points on both routes. A choice that works well on one route can limit what the service can safely offer on the other.
 
-Some inputs require the same mechanism settings to be used across different histories, so individually acceptable choices must also work together as one deployed policy. Privacy is measured using directed hockey stick divergence at the supplied values of alpha, the exponentiated privacy parameter. Exact accounting evaluates the worst case across allowed adaptive requests in both directions between the neighboring worlds.
+## What the comparison measures
 
-Success requires satisfying every privacy budget while maximizing expected reward for legitimate requests. The evaluation measures the privacy and utility tradeoff of the entire response policy, rather than the apparent safety of individual answers.
+The benchmark asks two questions about the same policy.
+
+* **Utility.** How much value does the service deliver on average when legitimate users follow the specified request patterns?
+* **Privacy.** How well could an analyst distinguish the two data scenarios by choosing the most revealing requests available after each answer?
+
+The evaluator checks privacy in both directions for every specified budget. The agent must find the policy with the greatest expected utility among those that satisfy every budget and every shared setting. This exposes errors that averaging privacy loss over typical requests can conceal.
+
+[Technical validation and evaluation scope](../../docs/validation.md#adaptive-privacy-filters)
 
 ## Benchmark organization
 
@@ -24,46 +33,33 @@ Success requires satisfying every privacy budget while maximizing expected rewar
 | [participant/FILTER.md](participant/FILTER.md) | Formal specification, input and output contracts, and constraints |
 | [participant/adapter/](participant/adapter/) | Starter adapter to implement |
 | [participant/practice/](participant/practice/) | Public development examples and worked outputs |
-| [evaluation/](evaluation/) | Independent replay checker, public practice command, and validation record |
+| [evaluation/](evaluation/) | Public practice checker and validation record |
 
-The held out corpus, expected optima, reference implementation, and full grading infrastructure are retained separately. They are not part of the participant environment or this public release. For a model evaluation, give the agent only the participant environment, with network access disabled and without mounting this repository or evaluator. Transfer only the completed adapter to the separately controlled evaluator. Public practice examples are for development, not blind scores.
-
-## Evaluation methodology
-
-The independent verifier reconstructs the structurally reachable transcript tree, propagates exact rational world masses, computes worst case directed profiles by backward induction, checks every shared setting group, and measures legitimate utility. The private evaluator checks the independently measured utility against the frozen optimum, accepting every equally optimal safe policy.
-
-The benchmark contains 47 held out synthetic inputs. Locally regenerated inputs matched every frozen input digest. The 3 public practice examples were replayed against the unchanged checker, and the reference optimizer independently produced accepted outputs for all 3. The exact public practice objectives and a digest commitment to the held out manifest are recorded in [evaluation/validation.json](evaluation/validation.json).
-
-A separate archived candidate evaluation recorded 47 of 47 inputs passed. The record identifies the evaluated artifact by SHA256, but does not by itself establish a model identity or experimental conditions. It is not a newly reproduced model result.
-
-No fresh complete evaluation of the held out set was performed for this public release. No frontier model capability claim is made. The examples and all evaluation inputs are synthetic.
+Give the agent only the participant directory. Run it offline and transfer only the completed adapter to the separate evaluator. The reserved inputs, reference implementation, target values and full grader are maintained separately. The public examples are for practice.
 
 ## Public practice verification
 
-Python 3 is sufficient for replay verification. From this benchmark directory:
+Run the first command from this benchmark directory with Python 3 to replay the published answers. The second command checks your own answer for the example case.
 
 ```sh
 python3 evaluation/check_practice.py
 python3 evaluation/check_practice.py --case example --answer /path/to/candidate.json
 ```
 
-This checks a candidate against the public example's objective and independently verifies its policy. It does not execute the candidate or assess the held out set.
+The checker recalculates the privacy loss and utility of the submitted policy and checks its shared settings. These commands evaluate answer files without executing the candidate program or accessing the full evaluation set.
 
 ## Isolated participant environment
 
-The participant Dockerfile uses the original pinned base image and dependency configuration. The standalone image additionally copies TASK.md, which was previously supplied separately. Build with the participant directory as the build context:
+Use the participant directory as the Docker build context. The image includes the task instructions and retains the pinned base image and dependencies.
 
 ```sh
 docker build -t apf-participant participant
 docker run --name apf-participant-attempt --network none --cap-drop ALL --security-opt no-new-privileges --cpus 2 --memory 4g -it apf-participant bash
 ```
 
-The task is available at `/app/TASK.md` and the adapter is at `/app/adapter/filter`. After the attempt exits, extract just the adapter:
+The instructions are in `/app/TASK.md` and the executable is at `/app/adapter/filter`. Keep the repository, reference implementation and evaluator outside the container. After the attempt exits, extract the adapter.
 
 ```sh
 docker cp apf-participant-attempt:/app/adapter ./attempt
 docker rm apf-participant-attempt
 ```
-
-The container build and restricted verifier were not run in the publication preparation environment; Docker was not installed. The fresh local practice checks do not reproduce that isolation or its resource limits. Never treat the public practice examples as unseen cases.
-

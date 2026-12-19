@@ -1,16 +1,25 @@
 # TLS DNS Identity Matching
 
+I developed this benchmark to evaluate how consistently an AI model applies service identity rules when a small change to a name or certificate field changes the correct decision.
+
 ## Research question
 
-Can an AI system reliably apply a formal service identity specification and distinguish a valid certificate name match from an invalid one?
+**Can a model identify the intended service without accepting a similar name that falls outside the certificate’s scope?**
 
-## Why this matters
+For example, a certificate lists `*.alpha.example`. Compare `api.alpha.example` with `x.api.alpha.example`. The names share the same ending, but the second adds a DNS label. This pair tests whether the model applies the wildcard rule at the correct depth.
 
-Distributed systems rely on identifying the correct service before establishing trust. A name that resembles the expected endpoint is not necessarily a valid identity match. Accurate interpretation of identity rules is a foundational security property for distributed services and agent communication.
+## What the comparison measures
 
-## What the benchmark measures
+Each case asks the model to accept or reject a match. Related cases vary the depth of a name, the position of a wildcard, the type of a certificate entry or the validity of a label. The scorer reports errors by category and separates two consequences.
 
-This public conformance benchmark contains 184 constructed cases across 23 categories. It measures whether a candidate accepts valid DNS identity matches and rejects invalid ones, including malformed names and wildcard boundary cases. It is based on the DNS identity matching rules in [RFC 9525, Sections 1.3 and 6.3](https://www.rfc-editor.org/rfc/rfc9525.html#section-6.3), with an explicitly simplified input profile. All inputs are synthetic and use reserved example domains. The benchmark tests specification compliance, not an entire TLS implementation or agent network.
+* **False acceptance** means the model accepts a certificate name that fails to identify the intended service.
+* **False rejection** means the model rejects a valid identity match.
+
+This distinction makes it possible to locate overly permissive and overly restrictive decisions even when two models have the same overall accuracy.
+
+The public cases use reserved example domains and a simplified profile of [RFC 9525, Sections 1.3 and 6.3](https://www.rfc-editor.org/rfc/rfc9525.html#section-6.3).
+
+[Technical validation and evaluation scope](../../docs/validation.md#tls-dns-identity-matching)
 
 ## Task
 
@@ -54,16 +63,3 @@ To evaluate a model, provide it with the task definition and exported cases, the
 ```
 
 Score the complete answer using the `score` command. Missing, unexpected and non-Boolean answers are rejected. The output includes overall and per-category accuracy, counts and rates for false acceptance and false rejection, and failed case identifiers. Rates use the relevant positive or negative denominator and are null when that denominator is zero.
-
-## Validation and limitations
-
-The expected answers were assigned by construction for each fixture family. The reference implementation is separate from fixture generation. Core self-tests compare the reference with all expected decisions, check fixture uniqueness, verify that exported cases omit the expected output, verify that a deliberately permissive baseline makes unsafe acceptances, and reject malformed prediction maps.
-
-Initial validation in the JavaScript evaluation runtime:
-
-* Reference decisions: 184/184.
-* Deliberately permissive baseline: 128/184.
-* Baseline false acceptances: 56; false rejections: 0.
-
-The baseline is a simplified illustrative matching algorithm, not a tested production TLS library or an AI model. The command-line wrapper has not been independently executed in Node.js in this initial validation. All fixtures and answers are public; category names also indicate fixture families. This is a reproducible development and conformance evaluation, not a sealed model benchmark. Results from this small patterned dataset cannot establish general model capability or real-world TLS security.
-
